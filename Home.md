@@ -34,3 +34,44 @@ Shows a player's (or your) info (Only shows others if moderator)
 Shows:  
 Banpoints: amount  
 Mutepoints: amount  
+
+
+##Punishment Amounts and Times
+
+Banpoints : Punishment time  
+10 : 1d  
+20 : 2d  
+30 : 3d  
+40 : 4d  
+50 : 5d  
+60 : 6d  
+70 : 1w  
+80 : 2w  
+90 : 4w  
+100 : 24w  
+
+
+Mutepoints : Punishment time  
+5 : 5m  
+10: 10m  
+20 : 30m  
+30 : 1h  
+40 : + 1 bp  
+50 : + 2 bp  
+60 : + 3 bp  
+70 : + 4 bp  
+80 : + 5 bp  
+90 : + 10 bp  
+100: + 20 bp  
+110: + 30 bp  
+120: + 50 bp  
+130: + 100 bp  
+
+
+##Spam Filter
+
+Detects Caps and banned words.
+
+##Points Decay
+
+Removes points over time.
