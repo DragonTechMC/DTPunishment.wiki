@@ -1,6 +1,8 @@
 # DTPunishment Wiki
 
-##Commands
+TODO: NEEDS UPDATING
+
+## Commands
 
 Key:   
 `<Required>`   
@@ -36,7 +38,7 @@ Banpoints: amount
 Mutepoints: amount  
 
 
-##Punishment Amounts and Times
+## Punishment Amounts and Times
 
 Banpoints : Punishment time  
 10 : 1d  
@@ -68,10 +70,10 @@ Mutepoints : Punishment time
 130: + 100 bp  
 
 
-##Spam Filter
+## Spam Filter
 
 Detects Caps and banned words.
 
-##Points Decay
+## Points Decay
 
 Removes points over time.
