@@ -9,11 +9,11 @@ Key:
 **Alias':** `/mutepoints, /mp`  
 _Base Permission:_ `dtpunishment.mutepoints`
 
-**Shows how many Mute Points the specified player has. ** 
+**Shows how many Mute Points the specified player has. **   
 `/mp show <player>`  
 _Permission:_ `dtpunishment.mutepoints.show`
 
-**Adds a specified amount of Mute Points to the specified player.**
+**Adds a specified amount of Mute Points to the specified player.**  
 `/mp add <player> <amount>`    
 _Permission:_ `dtpunishment.mutepoints.add`
 
