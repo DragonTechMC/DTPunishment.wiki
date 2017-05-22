@@ -7,6 +7,7 @@ This plugin is an automatic punishment system which includes a point system and 
 ## Links
 
 **Website:** http://www.dragontechmc.com/  
+**Patreon:** https://www.patreon.com/DragonTechMC
 **Ore:** TO BE ADDED  
 **Sponge Forum:** TO BE ADDED  
 **Issues:** https://github.com/DragonTechMC/DTPunishment/issues  
