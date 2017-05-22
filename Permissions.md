@@ -1,8 +1,8 @@
 # Permissions
 
-## Mute Points
+## Mute Points  
 
-Base: `dtpunishment.mutepoints`
+Base: `dtpunishment.mutepoints`  
 All: `dtpunishment.mutepoints.*`
 ```
 dtpunishment.mutepoints.show
@@ -12,7 +12,7 @@ dtpunishment.mutepoints.remove
 
 ## Ban Points
 
-Base: `dtpunishment.banpoints`
+Base: `dtpunishment.banpoints`  
 All: `dtpunishment.banpoints.*`
 ```
 dtpunishment.banpoints.show
@@ -29,7 +29,7 @@ dtpunishment.playerinfo
 
 ### Admin Commands
 
-Base: `dtpunishment.dtp`
+Base: `dtpunishment.dtp`  
 All: `dtpunishment.admin.*`
 ```
 dtpunishment.admin.addwords
