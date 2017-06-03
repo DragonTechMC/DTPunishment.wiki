@@ -9,5 +9,5 @@ This plugin is an automatic punishment system which includes a point system and 
 **Website:** http://www.dragontechmc.com/  
 **Patreon:** https://www.patreon.com/DragonTechMC  
 **Ore:** TO BE ADDED  
-**Sponge Forum:** https://forums.spongepowered.org/t/19180 
+**Sponge Forum:** https://forums.spongepowered.org/t/19180   
 **Issues:** https://github.com/DragonTechMC/DTPunishment/issues  
