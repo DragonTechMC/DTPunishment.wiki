@@ -39,6 +39,12 @@ Key:
 
 `/dtp listwords` - List all words on the banned word list.    
 
-`/dtp unmute <player>` - Unmute a specified player.    
+`/dtp unmute <player>` - Unmute a specified player; this does not remove any points.    
 
 `/dtp lastoffence <player>` - Show the last offence.   
+
+## Nucleus
+
+This plugin was designed to be used alongside Nucleus.
+
+`/unban <name>` - Unbans a player; this does not remove any points.
