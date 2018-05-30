@@ -39,3 +39,9 @@ dtpunishment.admin.unmute
 dtpunishment.admin.lastoffence
 dtpunishment.admin.reload
 ```
+
+Staff Notify Permission
+
+```dtpunishment.staff.notify```
+
+Shows when mute/ban points have been added.
